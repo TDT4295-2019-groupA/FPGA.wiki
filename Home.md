@@ -1,0 +1,1 @@
+you probably mean to go [here](https://github.com/TDT4295-2019-groupA/planning/wiki)
